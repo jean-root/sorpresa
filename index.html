@@ -100,10 +100,24 @@
   /* Moon */
   .moon-wrapper {
     position: fixed;
-    top: 6%;
-    right: 12%;
+    top: 4%;
+    right: 5%;
     z-index: 1;
     animation: moonGlow 4s ease-in-out infinite alternate;
+  }
+
+  @media (max-width: 600px) {
+    .moon-wrapper {
+      top: 3%;
+      right: 5%;
+    }
+    .moon {
+      width: 75px !important;
+      height: 75px !important;
+    }
+    .greeting-label {
+      margin-top: 80px;
+    }
   }
 
   .moon {
